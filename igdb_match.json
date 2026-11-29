@@ -190,7 +190,7 @@
   "시리즈": [
    "League of Legends"
   ],
-  "평점": 90.0,
+  "평점": 71.7,
   "url": "https://www.igdb.com/games/bandle-tale-a-league-of-legends-story",
   "경로": "steam",
   "확신": "확실"
@@ -415,7 +415,9 @@
    "Android",
    "PC",
    "iOS",
-   "Mac"
+   "PS5",
+   "Mac",
+   "Switch"
   ],
   "시리즈": [],
   "평점": 77.9,
@@ -581,7 +583,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 86.1,
+  "평점": 86.0,
   "url": "https://www.igdb.com/games/vampire-survivors",
   "경로": "steam",
   "확신": "확실"
@@ -602,7 +604,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 71.8,
+  "평점": 71.7,
   "url": "https://www.igdb.com/games/cloverpit",
   "경로": "steam",
   "확신": "확실"
@@ -1337,7 +1339,7 @@
    "PC"
   ],
   "시리즈": [],
-  "평점": 60.4,
+  "평점": 60.3,
   "url": "https://www.igdb.com/games/totally-accurate-battlegrounds",
   "경로": "steam",
   "확신": "확실"
@@ -1400,7 +1402,7 @@
    "PC"
   ],
   "시리즈": [],
-  "평점": 79.5,
+  "평점": 79.4,
   "url": "https://www.igdb.com/games/noita",
   "경로": "steam",
   "확신": "확실"
@@ -1719,7 +1721,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 76.2,
+  "평점": 77.4,
   "url": "https://www.igdb.com/games/core-keeper",
   "경로": "steam",
   "확신": "확실"
@@ -1905,7 +1907,7 @@
   "시리즈": [
    "Marvel"
   ],
-  "평점": 77.1,
+  "평점": 77.0,
   "url": "https://www.igdb.com/games/marvel-rivals",
   "경로": "steam",
   "확신": "확실"
@@ -2342,6 +2344,7 @@
   "출시일": "2016-06-29",
   "플랫폼": [
    "PS4",
+   "Android",
    "PC",
    "iOS",
    "Mac",
@@ -2811,7 +2814,7 @@
   "시리즈": [
    "Onimusha"
   ],
-  "평점": 85.5,
+  "평점": 85.7,
   "url": "https://www.igdb.com/games/onimusha-way-of-the-sword",
   "경로": "검색",
   "확신": "확실"
@@ -2991,7 +2994,7 @@
    "X360"
   ],
   "시리즈": [],
-  "평점": 75.0,
+  "평점": 74.9,
   "url": "https://www.igdb.com/games/saints-row",
   "경로": "검색",
   "확신": "확실"
@@ -3224,7 +3227,7 @@
   "시리즈": [
    "Silent Hill"
   ],
-  "평점": 78.7,
+  "평점": 78.8,
   "url": "https://www.igdb.com/games/silent-hill-f",
   "경로": "검색",
   "확신": "확실"
@@ -3524,7 +3527,7 @@
   "시리즈": [
    "Star Wars"
   ],
-  "평점": 83.5,
+  "평점": 83.4,
   "url": "https://www.igdb.com/games/star-wars-jedi-survivor",
   "경로": "검색",
   "확신": "확실"
@@ -3843,7 +3846,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 76.8,
+  "평점": 77.0,
   "url": "https://www.igdb.com/games/mafia-definitive-edition",
   "경로": "검색",
   "확신": "확실"
@@ -3998,7 +4001,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 79.9,
+  "평점": 79.7,
   "url": "https://www.igdb.com/games/end-of-abyss",
   "경로": "검색",
   "확신": "확실"
@@ -4031,7 +4034,7 @@
    "Mac"
   ],
   "시리즈": [],
-  "평점": 87.0,
+  "평점": 86.7,
   "url": "https://www.igdb.com/games/control-resonant--1",
   "경로": "검색",
   "확신": "확실"
@@ -4172,7 +4175,7 @@
    "PC"
   ],
   "시리즈": [],
-  "평점": 84.5,
+  "평점": 84.4,
   "url": "https://www.igdb.com/games/replaced",
   "경로": "검색",
   "확신": "확실"
@@ -4265,7 +4268,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 86.1,
+  "평점": 86.0,
   "url": "https://www.igdb.com/games/phantom-blade-zero",
   "경로": "검색",
   "확신": "확실"
@@ -4308,7 +4311,7 @@
   "시리즈": [
    "Yakuza: Like a Dragon"
   ],
-  "평점": 85.0,
+  "평점": 85.2,
   "url": "https://www.igdb.com/games/yakuza-like-a-dragon",
   "경로": "검색",
   "확신": "확실"
@@ -4398,7 +4401,7 @@
   "시리즈": [
    "Grand Theft Auto"
   ],
-  "평점": 96.4,
+  "평점": 95.5,
   "url": "https://www.igdb.com/games/grand-theft-auto-vi",
   "경로": "검색",
   "확신": "확실"
@@ -4433,7 +4436,7 @@
   "시리즈": [
    "Call of Duty"
   ],
-  "평점": 52.7,
+  "평점": 52.9,
   "url": "https://www.igdb.com/games/call-of-duty-black-ops-7",
   "경로": "검색",
   "확신": "확실"
@@ -4596,7 +4599,7 @@
   "시리즈": [
    "Dungeon & Fighter"
   ],
-  "평점": 82.5,
+  "평점": 82.4,
   "url": "https://www.igdb.com/games/the-first-berserker-khazan",
   "경로": "검색",
   "확신": "확실"
@@ -4734,7 +4737,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 89.9,
+  "평점": 89.7,
   "url": "https://www.igdb.com/games/alan-wake-ii",
   "경로": "검색",
   "확신": "확실"
@@ -4786,7 +4789,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 70.6,
+  "평점": 70.8,
   "url": "https://www.igdb.com/games/immortals-of-aveum",
   "경로": "검색",
   "확신": "확실"
@@ -4807,7 +4810,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 86.1,
+  "평점": 86.0,
   "url": "https://www.igdb.com/games/sea-of-stars",
   "경로": "검색",
   "확신": "확실"
@@ -5042,7 +5045,7 @@
   "시리즈": [
    "Diablo"
   ],
-  "평점": 83.4,
+  "평점": 83.5,
   "url": "https://www.igdb.com/games/diablo-iv",
   "경로": "검색",
   "확신": "확실"
@@ -5937,7 +5940,7 @@
   "시리즈": [
    "Monster Hunter"
   ],
-  "평점": 88.5,
+  "평점": 88.4,
   "url": "https://www.igdb.com/games/monster-hunter-world",
   "경로": "검색",
   "확신": "확실"
@@ -6002,7 +6005,7 @@
   "시리즈": [
    "Titanfall"
   ],
-  "평점": 86.1,
+  "평점": 86.0,
   "url": "https://www.igdb.com/games/titanfall-2",
   "경로": "검색",
   "확신": "확실"
@@ -6019,7 +6022,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 85.0,
+  "평점": 84.9,
   "url": "https://www.igdb.com/games/frostpunk",
   "경로": "검색",
   "확신": "확실"
@@ -6428,7 +6431,7 @@
   "시리즈": [
    "Fallout"
   ],
-  "평점": 56.2,
+  "평점": 56.3,
   "url": "https://www.igdb.com/games/fallout-76",
   "경로": "검색",
   "확신": "확실"
