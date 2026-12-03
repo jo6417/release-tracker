@@ -376,9 +376,25 @@ def main():
             if not src or d["정밀도"] != "확정" or src == r["날짜"]:
                 continue
             past = src < today
+            kr = d.get("국내날짜")
+            # 노션에 해외 개봉일이 그대로 들어 있고 국내 개봉일이 따로 나왔다 —
+            # 사람이 고친 값이 아니라 처음 등록 때 들어간 해외 날짜다. 이건
+            # plan()이 원래 하려던 일(국내 날짜 우선)이라 묻지 않고 바로 고친다.
+            # 2026-12-04: 둠스데이·듄3가 국내 12-16 확정 뒤에도 캘린더에 북미
+            # 12-18로 남아 있었다. 2일 차이라 아래 MIN_SHIFT에 접혀서다.
+            if kr and not past and r["날짜"] == d.get("날짜") and kr != r["날짜"]:
+                print(f"   {r['제목'][:28]:28} 해외 {r['날짜']} → 국내 {kr}")
+                if not a.dry:
+                    patch(r["id"], {"출시·개봉일": {"date": {"start": kr}},
+                                    "마지막확인": {"date": {"start": today}}})
+                    time.sleep(0.34)
+                changed += 1
+                continue
             # 지나간 날짜는 차이의 크기와 무관하게 묻는다. 며칠짜리여도
             # "이미 나왔다"는 뜻이라 지역 차이로 넘길 수 없다.
-            if not past and abs((datetime.date.fromisoformat(src)
+            # MIN_SHIFT는 해외 날짜와 국내 날짜를 구분 못 할 때의 접기다.
+            # 소스가 국내 날짜를 줬다면 지역 차이일 수 없으니 며칠짜리도 묻는다.
+            if not past and not kr and abs((datetime.date.fromisoformat(src)
                     - datetime.date.fromisoformat(r["날짜"])).days) < MIN_SHIFT:
                 continue
             prev = sent.get(r["id"])
