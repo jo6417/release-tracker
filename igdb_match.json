@@ -434,7 +434,7 @@
    "Steam VR"
   ],
   "시리즈": [],
-  "평점": 79.0,
+  "평점": 78.9,
   "url": "https://www.igdb.com/games/blade-and-sorcery",
   "경로": "steam",
   "확신": "확실"
@@ -450,7 +450,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 91.2,
+  "평점": 91.3,
   "url": "https://www.igdb.com/games/mewgenics",
   "경로": "steam",
   "확신": "확실"
@@ -473,7 +473,7 @@
   "시리즈": [
    "Borderlands"
   ],
-  "평점": 73.6,
+  "평점": 73.7,
   "url": "https://www.igdb.com/games/borderlands-the-pre-sequel",
   "경로": "steam",
   "확신": "확실"
@@ -1461,7 +1461,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 90.1,
+  "평점": 89.9,
   "url": "https://www.igdb.com/games/the-binding-of-isaac-rebirth",
   "경로": "steam",
   "확신": "확실"
@@ -1839,7 +1839,7 @@
   "시리즈": [
    "Dragon's Dogma"
   ],
-  "평점": 81.9,
+  "평점": 82.0,
   "url": "https://www.igdb.com/games/dragons-dogma-ii",
   "경로": "steam",
   "확신": "확실"
@@ -1943,7 +1943,7 @@
   "시리즈": [
    "Monster Hunter"
   ],
-  "평점": 85.2,
+  "평점": 84.7,
   "url": "https://www.igdb.com/games/monster-hunter-wilds",
   "경로": "steam",
   "확신": "확실"
@@ -2101,7 +2101,7 @@
   "시리즈": [
    "Dragon Age"
   ],
-  "평점": 80.0,
+  "평점": 80.1,
   "url": "https://www.igdb.com/games/dragon-age-the-veilguard",
   "경로": "steam",
   "확신": "확실"
@@ -2315,7 +2315,7 @@
   "시리즈": [
    "The Witcher"
   ],
-  "평점": 92.8,
+  "평점": 92.7,
   "url": "https://www.igdb.com/games/the-witcher-3-wild-hunt",
   "경로": "steam",
   "확신": "확실"
@@ -2638,6 +2638,7 @@
   "출시일": "2026-09-22",
   "플랫폼": [
    "Series X|S",
+   "PS4",
    "Switch 2",
    "PC",
    "PS5",
@@ -2669,7 +2670,9 @@
   "id": 414966,
   "이름": "Nodusfall",
   "출시일": null,
-  "플랫폼": [],
+  "플랫폼": [
+   "PC"
+  ],
   "시리즈": [],
   "평점": null,
   "url": "https://www.igdb.com/games/nodusfall",
@@ -2710,7 +2713,7 @@
  "Acornia: Mirror Worlds": {
   "id": 414957,
   "이름": "Acornia: Mirror Worlds",
-  "출시일": "2027-12-31",
+  "출시일": "2027-03-04",
   "플랫폼": [
    "Series X|S",
    "Switch 2",
@@ -2744,7 +2747,7 @@
  "도깨비": {
   "id": 130806,
   "이름": "DokeV",
-  "출시일": null,
+  "출시일": "2028-12-31",
   "플랫폼": [
    "PS4",
    "PC",
@@ -2814,7 +2817,7 @@
   "시리즈": [
    "Onimusha"
   ],
-  "평점": 85.7,
+  "평점": 85.4,
   "url": "https://www.igdb.com/games/onimusha-way-of-the-sword",
   "경로": "검색",
   "확신": "확실"
@@ -2987,15 +2990,15 @@
   "확신": "확실"
  },
  "세인츠로우": {
-  "id": 825,
+  "id": 198113,
   "이름": "Saints Row",
   "출시일": "2006-08-29",
   "플랫폼": [
-   "X360"
+   "Mobile"
   ],
   "시리즈": [],
-  "평점": 74.9,
-  "url": "https://www.igdb.com/games/saints-row",
+  "평점": 62.0,
+  "url": "https://www.igdb.com/games/saints-row--2",
   "경로": "검색",
   "확신": "확실"
  },
@@ -3289,7 +3292,7 @@
    "Metal Gear",
    "Metal Gear Solid"
   ],
-  "평점": 87.6,
+  "평점": 87.5,
   "url": "https://www.igdb.com/games/metal-gear-solid-delta-snake-eater",
   "경로": "검색",
   "확신": "확실"
@@ -3405,7 +3408,7 @@
   "시리즈": [
    "The Legend of Zelda"
   ],
-  "평점": 84.4,
+  "평점": 84.2,
   "url": "https://www.igdb.com/games/the-legend-of-zelda-echoes-of-wisdom",
   "경로": "검색",
   "확신": "확실"
@@ -3476,7 +3479,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 74.9,
+  "평점": 75.0,
   "url": "https://www.igdb.com/games/rise-of-the-ronin",
   "경로": "검색",
   "확신": "확실"
@@ -4085,7 +4088,7 @@
    "X-Men",
    "Wolverine"
   ],
-  "평점": 81.4,
+  "평점": 81.1,
   "url": "https://www.igdb.com/games/marvels-wolverine",
   "경로": "검색",
   "확신": "확실"
@@ -4350,7 +4353,7 @@
   "시리즈": [
    "Call of Duty"
   ],
-  "평점": 61.3,
+  "평점": 61.6,
   "url": "https://www.igdb.com/games/call-of-duty-modern-warfare-iii",
   "경로": "검색",
   "확신": "확실"
@@ -4401,7 +4404,7 @@
   "시리즈": [
    "Grand Theft Auto"
   ],
-  "평점": 95.5,
+  "평점": 96.4,
   "url": "https://www.igdb.com/games/grand-theft-auto-vi",
   "경로": "검색",
   "확신": "확실"
@@ -4634,7 +4637,7 @@
   "시리즈": [
    "Yakuza: Like a Dragon"
   ],
-  "평점": 79.7,
+  "평점": 79.6,
   "url": "https://www.igdb.com/games/like-a-dragon-pirate-yakuza-in-hawaii",
   "경로": "검색",
   "확신": "확실"
@@ -5066,7 +5069,7 @@
   "시리즈": [
    "The Witcher"
   ],
-  "평점": 92.8,
+  "평점": 92.7,
   "url": "https://www.igdb.com/games/the-witcher-3-wild-hunt",
   "경로": "검색",
   "확신": "확실"
@@ -5178,7 +5181,7 @@
   "시리즈": [
    "Sonic The Hedgehog"
   ],
-  "평점": 72.4,
+  "평점": 72.2,
   "url": "https://www.igdb.com/games/sonic-frontiers",
   "경로": "검색",
   "확신": "확실"
@@ -5417,7 +5420,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 89.5,
+  "평점": 89.4,
   "url": "https://www.igdb.com/games/demons-souls",
   "경로": "검색",
   "확신": "확실"
@@ -5754,7 +5757,7 @@
   "시리즈": [
    "Grand Theft Auto"
   ],
-  "평점": 88.9,
+  "평점": 88.8,
   "url": "https://www.igdb.com/games/grand-theft-auto-v",
   "경로": "검색",
   "확신": "확실"
@@ -6390,7 +6393,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 61.7,
+  "평점": 61.8,
   "url": "https://www.igdb.com/games/anthem",
   "경로": "검색",
   "확신": "확실"
@@ -6653,7 +6656,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 67.5,
+  "평점": 67.4,
   "url": "https://www.igdb.com/games/mafia-iii",
   "경로": "검색",
   "확신": "확실"
@@ -7065,7 +7068,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 65.7,
+  "평점": 65.6,
   "url": "https://www.igdb.com/games/saints-row-gat-out-of-hell",
   "경로": "검색",
   "확신": "확실"
@@ -7152,7 +7155,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 81.6,
+  "평점": 81.3,
   "url": "https://www.igdb.com/games/the-evil-within-2",
   "경로": "검색",
   "확신": "확실"
