@@ -305,7 +305,7 @@
    "Dungeons & Dragons",
    "Forgotten Realms"
   ],
-  "평점": 94.8,
+  "평점": 94.9,
   "url": "https://www.igdb.com/games/baldurs-gate-iii",
   "경로": "steam",
   "확신": "확실"
@@ -323,7 +323,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 76.3,
+  "평점": 76.0,
   "url": "https://www.igdb.com/games/grounded",
   "경로": "steam",
   "확신": "확실"
@@ -1269,7 +1269,7 @@
  "머시나리움 2": {
   "id": 422247,
   "이름": "Machinarium 2",
-  "출시일": null,
+  "출시일": "2027-12-31",
   "플랫폼": [
    "PC",
    "Mac"
@@ -2017,7 +2017,7 @@
   "시리즈": [
    "Cyberpunk"
   ],
-  "평점": 79.3,
+  "평점": 79.4,
   "url": "https://www.igdb.com/games/cyberpunk-2077",
   "경로": "steam",
   "확신": "확실"
@@ -2653,7 +2653,7 @@
  "Greak 2: Alliance of the Storms": {
   "id": 415149,
   "이름": "Greak 2: Alliance of the Storms",
-  "출시일": "2027-12-31",
+  "출시일": "2027-06-30",
   "플랫폼": [
    "Series X|S",
    "PC",
@@ -2739,7 +2739,7 @@
   "시리즈": [
    "Call of Duty"
   ],
-  "평점": 83.3,
+  "평점": 83.4,
   "url": "https://www.igdb.com/games/call-of-duty-modern-warfare-4",
   "경로": "검색",
   "확신": "확실"
@@ -3340,7 +3340,7 @@
   "시리즈": [
    "Metro"
   ],
-  "평점": 69.2,
+  "평점": 81.9,
   "url": "https://www.igdb.com/games/metro-awakening-vr",
   "경로": "검색",
   "확신": "낮음"
@@ -4053,7 +4053,7 @@
   "시리즈": [
    "Silent Hill"
   ],
-  "평점": 78.0,
+  "평점": 74.7,
   "url": "https://www.igdb.com/games/silent-hill-townfall",
   "경로": "검색",
   "확신": "확실"
@@ -4211,7 +4211,7 @@
    "Mac"
   ],
   "시리즈": [],
-  "평점": 55.9,
+  "평점": 56.0,
   "url": "https://www.igdb.com/games/nte-neverness-to-everness",
   "경로": "검색",
   "확신": "확실"
@@ -4271,7 +4271,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 86.0,
+  "평점": 85.7,
   "url": "https://www.igdb.com/games/phantom-blade-zero",
   "경로": "검색",
   "확신": "확실"
@@ -4404,7 +4404,7 @@
   "시리즈": [
    "Grand Theft Auto"
   ],
-  "평점": 96.4,
+  "평점": 96.5,
   "url": "https://www.igdb.com/games/grand-theft-auto-vi",
   "경로": "검색",
   "확신": "확실"
@@ -5048,7 +5048,7 @@
   "시리즈": [
    "Diablo"
   ],
-  "평점": 83.5,
+  "평점": 83.4,
   "url": "https://www.igdb.com/games/diablo-iv",
   "경로": "검색",
   "확신": "확실"
@@ -5774,7 +5774,7 @@
   "시리즈": [
    "God of War"
   ],
-  "평점": 94.1,
+  "평점": 94.0,
   "url": "https://www.igdb.com/games/god-of-war--1",
   "경로": "검색",
   "확신": "확실"
@@ -6041,7 +6041,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 64.2,
+  "평점": 64.3,
   "url": "https://www.igdb.com/games/the-crew",
   "경로": "검색",
   "확신": "확실"
@@ -6742,7 +6742,7 @@
   "시리즈": [
    "Star Wars"
   ],
-  "평점": 68.1,
+  "평점": 68.2,
   "url": "https://www.igdb.com/games/star-wars-battlefront--1",
   "경로": "검색",
   "확신": "확실"
