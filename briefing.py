@@ -11,7 +11,7 @@
 반대로 **지금 상태**를 매일 같은 시각에 늘어놓는다.
 
 순서에 의도가 있다. 이 프로젝트의 1순위는 "놓치고 넘어간 걸 발견하는 것"이라,
-당장 볼 수 있는 것 → 곧 볼 수 있는 것 → 지금 붙잡고 있는 것 → **오늘의 추천**
+당장 볼 수 있는 것 → 곧 볼 수 있는 것 → 지금 붙잡고 있는 것
 순으로 내려간다. 마지막 칸은 매일 다른 걸 집어 올린다.
 
 사용법:
@@ -122,9 +122,8 @@ def collect(cur, today):
         "곧": sorted(soon, key=_sort_key)[:SOON_MAX],
         "완결임박": sorted(ending, key=lambda r: r.get("완결일") or ""),
         "진행중": playing[:PLAYING_MAX],
-        "백로그": pick_backlog(backlog, today,
-                            BACKLOG_PICK_BUSY if busy(playing, today)
-                            else BACKLOG_PICK),
+        # The backlog remains in the works database, not daily notification cards.
+        "백로그": [],
     }
 
 
@@ -161,10 +160,10 @@ def build(sections, today):
     # 라벨은 알림 카드의 소제목이다. 구어체("아 맞다 이거")는 한 번은 재밌지만
     # 매일 같은 자리에 뜨면 실없어진다. 무엇을 모아둔 칸인지만 적는다.
     label = {"오늘": "오늘 공개", "곧": "공개 임박",
-             "완결임박": "완결 임박", "진행중": "진행 중", "백로그": "오늘의 추천"}
+             "완결임박": "완결 임박", "진행중": "진행 중"}
     summary, details, kinds = [], [], []
 
-    for key in ("오늘", "곧", "완결임박", "진행중", "백로그"):
+    for key in ("오늘", "곧", "완결임박", "진행중"):
         rows = sections[key]
         if not rows:
             continue
