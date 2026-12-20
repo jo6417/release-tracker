@@ -305,7 +305,7 @@
    "Dungeons & Dragons",
    "Forgotten Realms"
   ],
-  "평점": 94.9,
+  "평점": 95.0,
   "url": "https://www.igdb.com/games/baldurs-gate-iii",
   "경로": "steam",
   "확신": "확실"
@@ -850,7 +850,7 @@
   "시리즈": [
    "Max Payne"
   ],
-  "평점": 85.6,
+  "평점": 85.7,
   "url": "https://www.igdb.com/games/max-payne-3",
   "경로": "steam",
   "확신": "확실"
@@ -1194,7 +1194,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 91.5,
+  "평점": 91.4,
   "url": "https://www.igdb.com/games/hades--1",
   "경로": "steam",
   "확신": "확실"
@@ -2588,10 +2588,8 @@
   "출시일": "2021-02-10",
   "플랫폼": [
    "Stadia",
-   "Series X|S",
    "PS4",
    "PC",
-   "PS5",
    "XONE",
    "Switch"
   ],
@@ -2599,6 +2597,151 @@
   "평점": 82.0,
   "url": "https://www.igdb.com/games/little-nightmares-ii",
   "경로": "steam",
+  "확신": "확실"
+ },
+ "The Lord of the Rings: Legolas": {
+  "id": 434472,
+  "이름": "The Lord of the Rings: Legolas",
+  "출시일": null,
+  "플랫폼": [],
+  "시리즈": [
+   "The Lord of the Rings"
+  ],
+  "평점": null,
+  "url": "https://www.igdb.com/games/the-lord-of-the-rings-legolas",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "Judas": {
+  "id": 228527,
+  "이름": "Judas",
+  "출시일": "2027-12-31",
+  "플랫폼": [
+   "Series X|S",
+   "PC",
+   "PS5"
+  ],
+  "시리즈": [],
+  "평점": null,
+  "url": "https://www.igdb.com/games/judas--1",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "Dead Rising Wreckoning": {
+  "id": 434460,
+  "이름": "Dead Rising Wreckoning",
+  "출시일": "2028-12-31",
+  "플랫폼": [
+   "Series X|S",
+   "Switch 2",
+   "PC",
+   "PS5"
+  ],
+  "시리즈": [],
+  "평점": null,
+  "url": "https://www.igdb.com/games/dead-rising-wreckoning",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "Star Wars: Knights of the Old Republic Remake": {
+  "id": 168665,
+  "이름": "Star Wars: Knights of the Old Republic - Remake",
+  "출시일": null,
+  "플랫폼": [
+   "Series X|S",
+   "Switch 2",
+   "PC",
+   "PS5"
+  ],
+  "시리즈": [
+   "Star Wars"
+  ],
+  "평점": null,
+  "url": "https://www.igdb.com/games/star-wars-knights-of-the-old-republic-remake",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "C2135": {
+  "id": 434443,
+  "이름": "C2135",
+  "출시일": null,
+  "플랫폼": [
+   "PC"
+  ],
+  "시리즈": [],
+  "평점": null,
+  "url": "https://www.igdb.com/games/c2135",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "Crossfire": {
+  "id": 404692,
+  "이름": "Crossfire",
+  "출시일": "2027-12-31",
+  "플랫폼": [
+   "Series X|S",
+   "PC",
+   "PS5"
+  ],
+  "시리즈": [],
+  "평점": null,
+  "url": "https://www.igdb.com/games/crossfire--8",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "It Takes Another Two": {
+  "id": 434478,
+  "이름": "It Takes Another Two",
+  "출시일": "2028-12-31",
+  "플랫폼": [
+   "Series X|S",
+   "Switch 2",
+   "PC",
+   "PS5"
+  ],
+  "시리즈": [],
+  "평점": null,
+  "url": "https://www.igdb.com/games/it-takes-another-two",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "Codename: Rain": {
+  "id": 434466,
+  "이름": "Codename: Rain",
+  "출시일": null,
+  "플랫폼": [],
+  "시리즈": [],
+  "평점": null,
+  "url": "https://www.igdb.com/games/codename-rain",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "Armored Core Prisoner's Vigil": {
+  "id": 434491,
+  "이름": "Armored Core Prisoner's Vigil",
+  "출시일": "2027-12-31",
+  "플랫폼": [
+   "Series X|S",
+   "PC",
+   "PS5"
+  ],
+  "시리즈": [],
+  "평점": null,
+  "url": "https://www.igdb.com/games/armored-core-prisoners-vigil",
+  "경로": "검색",
+  "확신": "확실"
+ },
+ "Witchfire": {
+  "id": 76880,
+  "이름": "Witchfire",
+  "출시일": "2024-09-23",
+  "플랫폼": [
+   "PC"
+  ],
+  "시리즈": [],
+  "평점": 53.2,
+  "url": "https://www.igdb.com/games/witchfire",
+  "경로": "검색",
   "확신": "확실"
  },
  "Moonlighter 2: The Endless Vault": {
@@ -2739,7 +2882,7 @@
   "시리즈": [
    "Call of Duty"
   ],
-  "평점": 83.4,
+  "평점": 83.3,
   "url": "https://www.igdb.com/games/call-of-duty-modern-warfare-4",
   "경로": "검색",
   "확신": "확실"
@@ -2749,9 +2892,9 @@
   "이름": "DokeV",
   "출시일": "2028-12-31",
   "플랫폼": [
-   "PS4",
+   "Series X|S",
    "PC",
-   "XONE"
+   "PS5"
   ],
   "시리즈": [],
   "평점": null,
@@ -2799,7 +2942,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 88.0,
+  "평점": 87.6,
   "url": "https://www.igdb.com/games/aniimo",
   "경로": "검색",
   "확신": "확실"
@@ -2973,10 +3116,12 @@
   "이름": "BioShock Infinite",
   "출시일": "2013-03-25",
   "플랫폼": [
+   "Series X|S",
    "PS3",
    "PS4",
    "Linux",
    "PC",
+   "PS5",
    "Mac",
    "X360",
    "XONE"
@@ -3258,7 +3403,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 87.7,
+  "평점": 90.0,
   "url": "https://www.igdb.com/games/ghost-of-yotei",
   "경로": "검색",
   "확신": "확실"
@@ -3292,7 +3437,7 @@
    "Metal Gear",
    "Metal Gear Solid"
   ],
-  "평점": 87.5,
+  "평점": 87.4,
   "url": "https://www.igdb.com/games/metal-gear-solid-delta-snake-eater",
   "경로": "검색",
   "확신": "확실"
@@ -3861,6 +4006,7 @@
   "플랫폼": [
    "PS4",
    "PC",
+   "iOS",
    "XONE",
    "Switch"
   ],
@@ -3989,7 +4135,7 @@
   "시리즈": [
    "Doom"
   ],
-  "평점": 84.3,
+  "평점": 84.2,
   "url": "https://www.igdb.com/games/doom-the-dark-ages",
   "경로": "검색",
   "확신": "확실"
@@ -4135,7 +4281,7 @@
   "시리즈": [
    "Splatoon"
   ],
-  "평점": 84.2,
+  "평점": 84.7,
   "url": "https://www.igdb.com/games/splatoon-raiders",
   "경로": "검색",
   "확신": "확실"
@@ -4178,7 +4324,7 @@
    "PC"
   ],
   "시리즈": [],
-  "평점": 84.4,
+  "평점": 85.0,
   "url": "https://www.igdb.com/games/replaced",
   "경로": "검색",
   "확신": "확실"
@@ -4271,7 +4417,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 85.7,
+  "평점": 85.9,
   "url": "https://www.igdb.com/games/phantom-blade-zero",
   "경로": "검색",
   "확신": "확실"
@@ -4353,7 +4499,7 @@
   "시리즈": [
    "Call of Duty"
   ],
-  "평점": 61.6,
+  "평점": 61.5,
   "url": "https://www.igdb.com/games/call-of-duty-modern-warfare-iii",
   "경로": "검색",
   "확신": "확실"
@@ -4404,7 +4550,7 @@
   "시리즈": [
    "Grand Theft Auto"
   ],
-  "평점": 96.5,
+  "평점": 95.9,
   "url": "https://www.igdb.com/games/grand-theft-auto-vi",
   "경로": "검색",
   "확신": "확실"
@@ -4618,7 +4764,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 65.0,
+  "평점": 58.8,
   "url": "https://www.igdb.com/games/slitterhead",
   "경로": "검색",
   "확신": "확실"
@@ -5010,7 +5156,7 @@
   "시리즈": [
    "Atomic Universe"
   ],
-  "평점": 70.3,
+  "평점": 70.4,
   "url": "https://www.igdb.com/games/atomic-heart",
   "경로": "검색",
   "확신": "확실"
@@ -5248,7 +5394,7 @@
   "시리즈": [
    "Harry Potter"
   ],
-  "평점": 81.7,
+  "평점": 81.8,
   "url": "https://www.igdb.com/games/hogwarts-legacy",
   "경로": "검색",
   "확신": "확실"
@@ -5280,7 +5426,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 76.5,
+  "평점": 76.2,
   "url": "https://www.igdb.com/games/ghostwire-tokyo",
   "경로": "검색",
   "확신": "확실"
@@ -5660,7 +5806,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 77.1,
+  "평점": 77.0,
   "url": "https://www.igdb.com/games/days-gone",
   "경로": "검색",
   "확신": "확실"
@@ -5774,7 +5920,7 @@
   "시리즈": [
    "God of War"
   ],
-  "평점": 94.0,
+  "평점": 94.1,
   "url": "https://www.igdb.com/games/god-of-war--1",
   "경로": "검색",
   "확신": "확실"
@@ -6251,7 +6397,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 73.9,
+  "평점": 73.8,
   "url": "https://www.igdb.com/games/my-friend-pedro",
   "경로": "검색",
   "확신": "확실"
@@ -6656,7 +6802,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 67.4,
+  "평점": 67.5,
   "url": "https://www.igdb.com/games/mafia-iii",
   "경로": "검색",
   "확신": "확실"
@@ -6810,6 +6956,7 @@
   "플랫폼": [
    "PS4",
    "Linux",
+   "Switch 2",
    "PC",
    "Mac",
    "XONE",
@@ -6883,7 +7030,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 80.2,
+  "평점": 80.3,
   "url": "https://www.igdb.com/games/deus-ex-mankind-divided",
   "경로": "검색",
   "확신": "확실"
@@ -7050,7 +7197,7 @@
   "시리즈": [
    "Call of Duty"
   ],
-  "평점": 74.7,
+  "평점": 74.8,
   "url": "https://www.igdb.com/games/call-of-duty-wwii",
   "경로": "검색",
   "확신": "확실"
