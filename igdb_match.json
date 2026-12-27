@@ -305,7 +305,7 @@
    "Dungeons & Dragons",
    "Forgotten Realms"
   ],
-  "평점": 95.0,
+  "평점": 94.9,
   "url": "https://www.igdb.com/games/baldurs-gate-iii",
   "경로": "steam",
   "확신": "확실"
@@ -473,7 +473,7 @@
   "시리즈": [
    "Borderlands"
   ],
-  "평점": 73.7,
+  "평점": 73.6,
   "url": "https://www.igdb.com/games/borderlands-the-pre-sequel",
   "경로": "steam",
   "확신": "확실"
@@ -1363,7 +1363,7 @@
  "The Elder Scrolls V: Skyrim": {
   "id": 472,
   "이름": "The Elder Scrolls V: Skyrim",
-  "출시일": "2011-11-10",
+  "출시일": "2011-11-11",
   "플랫폼": [
    "PS3",
    "PC",
@@ -1479,7 +1479,7 @@
    "Switch"
   ],
   "시리즈": [],
-  "평점": 87.0,
+  "평점": 87.1,
   "url": "https://www.igdb.com/games/outer-wilds",
   "경로": "steam",
   "확신": "확실"
@@ -2017,7 +2017,7 @@
   "시리즈": [
    "Cyberpunk"
   ],
-  "평점": 79.4,
+  "평점": 79.3,
   "url": "https://www.igdb.com/games/cyberpunk-2077",
   "경로": "steam",
   "확신": "확실"
@@ -2153,7 +2153,7 @@
   "시리즈": [
    "Silent Hill"
   ],
-  "평점": 88.6,
+  "평점": 88.5,
   "url": "https://www.igdb.com/games/silent-hill-2--1",
   "경로": "steam",
   "확신": "확실"
@@ -2171,7 +2171,7 @@
   "시리즈": [
    "Resident Evil"
   ],
-  "평점": 89.6,
+  "평점": 89.8,
   "url": "https://www.igdb.com/games/resident-evil-requiem",
   "경로": "steam",
   "확신": "확실"
@@ -3403,7 +3403,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 90.0,
+  "평점": 89.9,
   "url": "https://www.igdb.com/games/ghost-of-yotei",
   "경로": "검색",
   "확신": "확실"
@@ -4550,7 +4550,7 @@
   "시리즈": [
    "Grand Theft Auto"
   ],
-  "평점": 95.9,
+  "평점": 96.2,
   "url": "https://www.igdb.com/games/grand-theft-auto-vi",
   "경로": "검색",
   "확신": "확실"
@@ -4700,7 +4700,7 @@
   "시리즈": [
    "Indiana Jones"
   ],
-  "평점": 88.4,
+  "평점": 88.2,
   "url": "https://www.igdb.com/games/indiana-jones-and-the-great-circle",
   "경로": "검색",
   "확신": "확실"
@@ -5426,7 +5426,7 @@
    "PS5"
   ],
   "시리즈": [],
-  "평점": 76.2,
+  "평점": 76.3,
   "url": "https://www.igdb.com/games/ghostwire-tokyo",
   "경로": "검색",
   "확신": "확실"
@@ -5920,7 +5920,7 @@
   "시리즈": [
    "God of War"
   ],
-  "평점": 94.1,
+  "평점": 94.0,
   "url": "https://www.igdb.com/games/god-of-war--1",
   "경로": "검색",
   "확신": "확실"
@@ -5988,7 +5988,7 @@
    "XONE"
   ],
   "시리즈": [],
-  "평점": 75.8,
+  "평점": 75.9,
   "url": "https://www.igdb.com/games/quantum-break",
   "경로": "검색",
   "확신": "확실"
@@ -6259,7 +6259,7 @@
   "시리즈": [
    "Assassin's Creed"
   ],
-  "평점": 84.7,
+  "평점": 84.6,
   "url": "https://www.igdb.com/games/assassins-creed-odyssey",
   "경로": "검색",
   "확신": "확실"
@@ -6482,7 +6482,7 @@
   "시리즈": [
    "Borderlands"
   ],
-  "평점": 78.6,
+  "평점": 78.5,
   "url": "https://www.igdb.com/games/borderlands-3",
   "경로": "검색",
   "확신": "확실"
@@ -6774,20 +6774,21 @@
   "확신": "확실"
  },
  "니어 : 오토마타": {
-  "id": 113345,
-  "이름": "Nier: Automata - Game of the Yorha Edition",
-  "출시일": "2019-02-21",
+  "id": 11208,
+  "이름": "Nier: Automata",
+  "출시일": "2017-02-23",
   "플랫폼": [
    "PS4",
-   "PC"
+   "PC",
+   "XONE"
   ],
   "시리즈": [
    "Drakengard"
   ],
-  "평점": 43.1,
-  "url": "https://www.igdb.com/games/nier-automata-game-of-the-yorha-edition",
+  "평점": 87.7,
+  "url": "https://www.igdb.com/games/nier-automata",
   "경로": "검색",
-  "확신": "낮음"
+  "확신": "확실"
  },
  "마피아3": {
   "id": 11492,
@@ -7124,7 +7125,7 @@
   "시리즈": [
    "Dragon Age"
   ],
-  "평점": 85.2,
+  "평점": 85.3,
   "url": "https://www.igdb.com/games/dragon-age-inquisition",
   "경로": "검색",
   "확신": "확실"
